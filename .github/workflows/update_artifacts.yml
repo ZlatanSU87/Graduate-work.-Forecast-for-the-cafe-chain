@@ -71,19 +71,6 @@ jobs:
               print(f'Скачан: {fname}')
           EOF
 
-      - name: Commit and push changes to GitHub
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add -f bot_project/artifacts/
-          if git diff --staged --quiet; then
-            echo "Нет изменений для коммита"
-          else
-            git commit -m "Auto-update artifacts [skip ci]"
-            git push
-          fi
-
-      # НОВЫЙ ШАГ: Отправка файлов на сервер FPS.ms по SFTP
       - name: Upload to FPS.ms via SFTP
         uses: wlixcc/SFTP-Deploy-Action@v1.2.4
         with:
