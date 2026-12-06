@@ -1,4 +1,31 @@
+# === СЕКРЕТЫ И КЛЮЧИ ===
 .env
+service_account.json
+kgout_token.json
+client_secrets.json
+
+# === ДАННЫЕ (СЫРЫЕ И ПРОМЕЖУТОЧНЫЕ) ===
+*.xlsx
+cafe_f_engin_EDA.csv
+raw_excel/
+/content/
+/kaggle/
+/output/
+
+# === ТЯЖЕЛЫЕ МОДЕЛИ ===
+*.pkl
+
+# === МУСОР PYTHON И СРЕДЫ ===
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+.local/
+.cache/
+.virtual_documents/
+
+# === ИСКЛЮЧЕНИЯ (Что МЫ ХОТИМ ВИДЕТЬ В РЕПОЗИТОРИИ) ===
+# Оставляем только 4 нужных файла артефактов для работы бота
+!bot_project/artifacts/forecast_dish.csv
+!bot_project/artifacts/forecast_total.csv
+!bot_project/artifacts/price_map.json
+!bot_project/artifacts/meta.json
