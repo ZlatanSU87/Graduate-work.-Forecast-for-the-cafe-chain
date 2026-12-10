@@ -2,7 +2,7 @@ name: Weekly Artifacts Update
 
 on:
   schedule:
-    - cron: '0 3 * * 0' # Каждое воскресенье в 03:00 UTC
+    - cron: '0 3 * * 2' # Теперь это вторник в 03:00 UTC
   workflow_dispatch: # Ручной запуск
 
 jobs:
